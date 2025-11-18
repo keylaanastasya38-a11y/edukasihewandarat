@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuis Edukasi Hewan</title>
+  <meta name="description" content="Kuis interaktif untuk menebak berbagai hewan — bagian dari Proyek Edukasi Hewan.">
+  <link rel="stylesheet" href="comel.css">
+</head>
+<body>
+  <header>
+    <h1>🎯 Kuis Edukasi Hewan</h1>
+    <p>Uji pengetahuanmu tentang hewan dalam proyek edukatif ini!</p>
+  </header>
+
+  <nav>
+    <a href="index.html">🏠 Beranda</a>
+    <a href="galeri1.html">🖼️ Galeri</a>
+    <a href="vidio.html">🎬 Video</a>
+    <a href="tentang.html">ℹ️ Tentang</a>
+    <a href="kuis.html">🎯 Kuis</a>
+  </nav>
+
+  <main>
+    <section id="kuis" style="margin-top:30px;">
+      <h2>🎯 Tebak Hewannya</h2>
+      <p>Klik tombol di bawah ini untuk menampilkan semua kuis hewan!</p>
+      <button onclick="showKuis()">Mulai Kuis</button>
+
+      <!-- Kuis Hewan -->
+      <section id="kuisSapi" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/sapi1.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Sapi','hasilSapi')">Sapi</button>
+        <button onclick="cekJawaban('Kuda','hasilSapi')">Kuda</button>
+        <p id="hasilSapi"></p>
+      </section>
+
+      <section id="kuisKucing" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/kucing.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Kucing','hasilKucing')">Kucing</button>
+        <button onclick="cekJawaban('Bebek','hasilKucing')">Bebek</button>
+        <p id="hasilKucing"></p>
+      </section>
+
+      <section id="kuisKuda" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/kuda.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Kuda','hasilKuda')">Kuda</button>
+        <button onclick="cekJawaban('Sapi','hasilKuda')">Sapi</button>
+        <p id="hasilKuda"></p>
+      </section>
+
+      <section id="kuisAyam" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/ayam1.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Ayam','hasilAyam')">Ayam</button>
+        <button onclick="cekJawaban('Bebek','hasilAyam')">Bebek</button>
+        <p id="hasilAyam"></p>
+      </section>
+
+      <section id="kuisDomba" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/doma.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Domba','hasilDomba')">Domba</button>
+        <button onclick="cekJawaban('Kuda','hasilDomba')">Kuda</button>
+        <p id="hasilDomba"></p>
+      </section>
+
+      <section id="kuisBebek" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/bebek.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Bebek','hasilBebek')">Bebek</button>
+        <button onclick="cekJawaban('Ayam','hasilBebek')">Ayam</button>
+        <p id="hasilBebek"></p>
+      </section>
+
+      <section id="kuisKeledai" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/keledai.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Keledai','hasilKeledai')">Keledai</button>
+        <button onclick="cekJawaban('Kuda','hasilKeledai')">Kuda</button>
+        <p id="hasilKeledai"></p>
+      </section>
+
+      <section id="kuisBabi" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/babi.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Babi','hasilBabi')">Babi</button>
+        <button onclick="cekJawaban('Sapi','hasilBabi')">Sapi</button>
+        <p id="hasilBabi"></p>
+      </section>
+
+      <section id="kuisKalkun" style="display:none;">
+        <h2>Kuis Hewan</h2>
+        <img src="images/kalkun.jpg.jpg" width="300">
+        <p>Hewan apakah ini?</p>
+        <button onclick="cekJawaban('Kalkun','hasilKalkun')">Kalkun</button>
+        <button onclick="cekJawaban('Ayam','hasilKalkun')">Ayam</button>
+        <p id="hasilKalkun"></p>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tim Proyek • Dibuat dengan HTML, CSS, dan Media Edukasi</p>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- 🎯 SCRIPT ASLI + PENAMBAHAN SUARA -->
+  <!-- ========================================================= -->
+  <script>
+    // Suara benar dan salah
+    const soundBenar = new Audio("audiobenar.mp3");
+    const soundSalah = new Audio("audiosalah1.mp3");
+
+    function showKuis() {
+      const ids = ['Sapi','Kucing','Kuda','Ayam','Domba','Bebek','Keledai','Babi','Kalkun'];
+      ids.forEach(id => document.getElementById('kuis' + id).style.display = 'block');
+    }
+
+    function cekJawaban(jawaban, hasilId) {
+      let hasil = document.getElementById(hasilId);
+      const benar = hasilId.replace('hasil','');
+      if (jawaban.toLowerCase() === benar.toLowerCase()) {
+        hasil.innerHTML = "✅ Benar! Ini adalah " + jawaban + ".";
+        hasil.style.color = "green";
+        soundBenar.currentTime = 0; // reset agar bisa dimainkan berulang
+        soundBenar.play();
+      } else {
+        hasil.innerHTML = "❌ Salah, coba lagi.";
+        hasil.style.color = "red";
+        soundSalah.currentTime = 0;
+        soundSalah.play();
+      }
+    }
+  </script>
+</body>
+</html>

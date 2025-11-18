@@ -1,0 +1,176 @@
+/* =========================================================
+🌸 TEMA: Pink–Ungu Gradasi (Lembut & Edukatif)
+========================================================= */
+
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Warna utama */
+:root {
+  --pink: #fcbad3;
+  --purple: #a280ff;
+  --light: #fff4fb;
+  --dark: #3a2e4d;
+  --gradient: linear-gradient(135deg, #fcbad3, #a280ff, #e4b1f0);
+}
+
+/* ===============================
+   LATAR & TEKS
+=============================== */
+body {
+  background: var(--gradient);
+  color: var(--dark);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ===============================
+   HEADER
+=============================== */
+header {
+  background: linear-gradient(135deg, #d5a6f0, #f9c5d1);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 5px solid #a56cc1;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 6px 12px rgba(162, 128, 255, 0.4);
+}
+
+header h1 {
+  font-size: 2rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+  font-size: 1.1rem;
+  background-color: rgba(255, 255, 255, 0.25);
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* ===============================
+   NAVIGASI
+=============================== */
+nav {
+  background: linear-gradient(90deg, #e9baff, #ffccdf);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 3px 10px rgba(150, 90, 200, 0.3);
+}
+
+nav a {
+  color: var(--dark);
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+nav a:hover {
+  background-color: #fff;
+  color: #a056b9;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+}
+
+nav a.active {
+  background-color: #b983ff;
+  color: white;
+  box-shadow: 0 0 12px rgba(185, 131, 255, 0.8);
+}
+
+/* ===============================
+   KONTEN UTAMA
+=============================== */
+main {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(140, 90, 180, 0.3);
+  backdrop-filter: blur(6px);
+}
+
+h2 {
+  color: #a056b9;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.7rem;
+}
+
+h3 {
+  color: #822fa0;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+/* Paragraf */
+p.small {
+  font-size: 1rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-left: 6px solid #cc8bf0;
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* Daftar anggota */
+ul.small {
+  list-style: none;
+  background: linear-gradient(120deg, #ffefff, #ffe3f4);
+  border: 2px dashed #c689ff;
+  padding: 15px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(162, 128, 255, 0.3);
+}
+
+ul.small li {
+  padding: 6px 0;
+  text-align: center;
+  font-weight: 500;
+  color: #7b2cbf;
+}
+
+/* ===============================
+   FOOTER
+=============================== */
+footer {
+  background: linear-gradient(90deg, #d6a4ff, #fbb1d8);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  border-top: 3px solid #b983ff;
+  border-radius: 25px 25px 0 0;
+  box-shadow: 0 -3px 10px rgba(160, 100, 220, 0.3);
+}
+
+/* ===============================
+   EFEK TAMBAHAN (sentuhan lucu)
+=============================== */
+h1::after, h2::after, h3::after {
+  content: " 🐾";
+}
+
+ul.small li::before {
+  content: "🌸 ";
+}

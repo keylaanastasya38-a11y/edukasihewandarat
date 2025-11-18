@@ -1,0 +1,230 @@
+/* =========================================================
+   🌸 TEMA PINK–UNGU GRADASI (Lembut, Lucu, dan Aesthetic)
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Nunito", sans-serif;
+}
+
+/* 🌈 Background pastel pink–ungu gradasi */
+body {
+  background: linear-gradient(135deg, #fde2f3, #e5b8f4, #d8b4f8);
+  color: #3a2b4d;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #f7c6ff, #e5a8e2, #d2afff);
+  color: #3a0944;
+  padding: 40px 20px;
+  border-bottom: 5px solid #d37af0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2.4em;
+  margin-bottom: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1.1em;
+  opacity: 0.9;
+}
+
+/* =========================================================
+   NAVIGASI
+   ========================================================= */
+nav {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 14px;
+  border-bottom: 2px solid #e3a7ff;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6b2b8a;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #e1b5ff;
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(158, 77, 255, 0.3);
+  transform: translateY(-3px);
+}
+
+/* =========================================================
+   KONTEN UTAMA
+   ========================================================= */
+main {
+  padding: 30px 10%;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.8em;
+  margin-bottom: 25px;
+  color: #551a8b;
+}
+
+/* =========================================================
+   GALERI GRID
+   ========================================================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* =========================================================
+   KARTU HEWAN
+   ========================================================= */
+.card {
+  background: linear-gradient(160deg, #ffffffd0, #fbe6ff, #efd5ff);
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(192, 136, 255, 0.2);
+  padding: 18px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e4c6ff;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(160, 77, 255, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+  color: #5b2080;
+  font-weight: 700;
+}
+
+audio {
+  width: 100%;
+  outline: none;
+  border-radius: 10px;
+}
+
+/* =========================================================
+   MODAL (DESKRIPSI)
+   ========================================================= */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 99;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(77, 41, 95, 0.65);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content {
+  background: linear-gradient(160deg, #fff0ff, #f7d8ff);
+  padding: 25px;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(99, 48, 144, 0.3);
+  animation: zoomIn 0.3s ease-in-out;
+}
+
+.modal-content h2 {
+  color: #611a8b;
+  margin-bottom: 10px;
+}
+
+.modal-content p {
+  color: #4a2a68;
+  font-size: 1.05em;
+}
+
+.close {
+  float: right;
+  font-size: 1.6em;
+  cursor: pointer;
+  color: #6a3b8d;
+  transition: color 0.2s;
+}
+
+.close:hover {
+  color: #000;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+footer {
+  text-align: center;
+  background: linear-gradient(90deg, #e5b8f4, #f6c1f6);
+  color: #4b1366;
+  padding: 15px;
+  font-weight: 600;
+  border-top: 3px solid #d37af0;
+  margin-top: 40px;
+}
+
+/* =========================================================
+   ANIMASI HALUS
+   ========================================================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  .card img {
+    height: 160px;
+  }
+}

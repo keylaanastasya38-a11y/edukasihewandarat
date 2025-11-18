@@ -1,0 +1,193 @@
+/* ===== STYLE UMUM ===== */
+body {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #dfe9f3 0%, #ffffff 100%);
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #2c3e50;
+  overflow-x: hidden;
+}
+
+/* Tambahan efek background lembut */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: radial-gradient(circle at 20% 30%, rgba(173, 216, 230, 0.3), transparent 50%),
+                    radial-gradient(circle at 80% 70%, rgba(144, 238, 144, 0.3), transparent 50%);
+  z-index: -1;
+  filter: blur(60px);
+}
+
+h1 {
+  color: #2c3e50;
+  margin: 35px 0 20px;
+  font-size: 2.6rem;
+  letter-spacing: 1.5px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  animation: fadeInDown 1s ease-in-out;
+}
+
+/* ===== ANIMASI ===== */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== NAVIGASI ===== */
+nav {
+  margin-bottom: 30px;
+  animation: fadeInDown 1.2s ease-in-out;
+}
+
+nav button {
+  background: linear-gradient(135deg, #a8dadc, #457b9d);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin: 6px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+nav button:hover {
+  background: linear-gradient(135deg, #457b9d, #1d3557);
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* ===== GALLERY HEWAN ===== */
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0 20px 60px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+  width: 240px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.06);
+}
+
+.card p {
+  font-weight: 600;
+  margin: 10px 0;
+  font-size: 18px;
+  color: #264653;
+}
+
+/* ===== TOMBOL AUDIO ===== */
+.btn-audio {
+  background: linear-gradient(135deg, #83e377, #38a169);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.15);
+}
+
+.btn-audio:hover {
+  background: linear-gradient(135deg, #38a169, #2f855a);
+  transform: scale(1.1);
+}
+
+/* ===== VIDEO ===== */
+video {
+  margin-top: 15px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  max-width: 90%;
+  transition: transform 0.3s ease;
+}
+
+video:hover {
+  transform: scale(1.02);
+}
+
+/* ===== STYLE UNTUK SEMUA KUIS ===== */
+#kuis, #kuisKucing, #kuisGajah {
+  background: rgba(255, 255, 255, 0.95);
+  margin: 35px auto;
+  padding: 35px;
+  border-radius: 25px;
+  width: 85%;
+  max-width: 600px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 1s ease-in-out;
+}
+
+#kuis h2, #kuisKucing h2, #kuisGajah h2 {
+  margin-bottom: 25px;
+  color: #1d3557;
+  font-size: 1.9rem;
+}
+
+#kuis img, #kuisKucing img, #kuisGajah img {
+  border-radius: 20px;
+  margin-bottom: 22px;
+  max-width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#kuis button, #kuisKucing button, #kuisGajah button {
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  margin: 8px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+#kuis button:hover, #kuisKucing button:hover, #kuisGajah button:hover {
+  background: linear-gradient(135deg, #e76f51, #c44536);
+  transform: translateY(-3px) scale(1.05);
+}
+
+#hasil, #hasilKucing, #hasilGajah {
+  font-weight: bold;
+  margin-top: 18px;
+  font-size: 17px;
+  color: #2a9d8f;
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri Hewan - Proyek Edukasi Hewan</title>
+  <meta name="description" content="Galeri hewan dengan gambar dan suara — sapi, kucing, kuda, ayam, domba, bebek, keledai, babi, dan kalkun.">
+  <link rel="stylesheet" href="galeri.css">
+</head>
+<body>
+  <header>
+    <h1>Galeri Hewan</h1>
+    <p>Lihat dan dengarkan suara hewan ternak serta peliharaan favoritmu!</p>
+  </header>
+<nav>
+  <a href="index.html">🏠 Beranda</a>
+  <a href="galeri1.html">🖼️ Galeri</a>
+  <a href="vidio.html">🎬 Video</a>
+  <a href="tentang.html">ℹ️ Tentang</a>
+  <a href="kuis.html">🎯 Kuis</a>
+</nav>
+
+
+  <main>
+    <!-- ========================================================= -->
+    <!-- 🐾 BAGIAN GALERI (ASLI TANPA DIUBAH) -->
+    <!-- ========================================================= -->
+    <section id="galeri">
+      <h2 style="margin-bottom:14px;color:#0b3a66;">Galeri Hewan</h2>
+      <div class="grid">
+
+        <!-- Sapi -->
+        <article class="card" id="sapi">
+          <div class="media">
+            <img src="images/sapi1.jpg" alt="Sapi">
+          </div>
+          <h3>Sapi (cow)</h3>
+          <audio controls>
+            <source src="audiosapi.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Kucing -->
+        <article class="card" id="kucing">
+          <div class="media">
+            <img src="images/kucing.jpg" alt="Kucing">
+          </div>
+          <h3>Kucing (cat)</h3>
+          <audio controls>
+            <source src="audioKucing.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Kuda -->
+        <article class="card" id="kuda">
+          <div class="media">
+            <img src="images/kuda.jpg" alt="Kuda">
+          </div>
+          <h3>Kuda (horse)</h3>
+          <audio controls>
+            <source src="audiokuda.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Ayam -->
+        <article class="card" id="ayam">
+          <div class="media">
+            <img src="images/ayam1.jpg" alt="Ayam">
+          </div>
+          <h3>Ayam Jantan (Rooster)</h3>
+          <audio controls>
+            <source src="audioayam.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Domba -->
+        <article class="card" id="domba">
+          <div class="media">
+            <img src="images/doma.jpg" alt="Domba">
+          </div>
+          <h3>Domba (sheep)</h3>
+          <audio controls>
+            <source src="audiodomba.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Bebek -->
+        <article class="card" id="bebek">
+          <div class="media">
+            <img src="images/bebek.jpg" alt="Bebek">
+          </div>
+          <h3>Bebek (duck)</h3>
+          <audio controls>
+            <source src="audiobebek.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Kedelai -->
+        <article class="card" id="kedelai">
+          <div class="media">
+            <img src="images/keledai.jpg" alt="Kedelai">
+          </div>
+          <h3>Keledai (Donkey)</h3>
+          <audio controls>
+            <source src="audiokeledai.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Babi -->
+        <article class="card" id="babi">
+          <div class="media">
+            <img src="images/babi.jpg" alt="Babi">
+          </div>
+          <h3>Babi (pig)</h3>
+          <audio controls>
+            <source src="babi.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <!-- Kalkun -->
+        <article class="card" id="kalkun">
+          <div class="media">
+            <img src="images/kalkun.jpg.jpg" alt="Kalkun">
+          </div>
+          <h3>Kalkun (turkey)</h3>
+          <audio controls>
+            <source src="audiokalkun.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Kelompok Proyek • Dibuat dengan HTML, CSS, dan Audio Visual Edukatif</p>
+  </footer>
+
+  <!-- Modal Deskripsi -->
+  <div id="hewanModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="tutupModal()">&times;</span>
+      <h2 id="namaHewan"></h2>
+      <p id="deskripsiHewan"></p>
+    </div>
+  </div>
+
+  <script>
+    const deskripsi = {
+      "kucing": "🐱 Kucing adalah hewan peliharaan yang lucu, lincah, dan cerdas.",
+      "sapi": "🐮 Sapi adalah hewan pemakan rumput yang menghasilkan susu dan daging.",
+      "kuda": "🐴 Kuda dikenal kuat dan sering digunakan untuk transportasi.",
+      "ayam": "🐓 Ayam jantan dikenal dengan kokok khasnya di pagi hari.",
+      "domba": "🐑 Domba penghasil wol dan dikenal jinak.",
+      "bebek": "🦆 Bebek adalah unggas air dengan kaki berselaput.",
+      "kedelai": "🫏 Keledai adalah hewan pekerja yang kuat dan sabar.",
+      "babi": "🐷 Babi adalah hewan mamalia yang cerdas.",
+      "kalkun": "🦃 Kalkun dikenal dari suara khas dan bulunya yang lebar."
+    };
+
+    document.querySelectorAll('.media img').forEach(img => {
+      img.addEventListener('click', function() {
+        const id = this.closest('article').id;
+        document.getElementById('hewanModal').style.display = 'flex';
+        document.getElementById('namaHewan').textContent = this.alt;
+        document.getElementById('deskripsiHewan').textContent = deskripsi[id] || "Deskripsi belum tersedia.";
+      });
+    });
+
+    function tutupModal() {
+      document.getElementById('hewanModal').style.display = 'none';
+    }
+
+    window.onclick = function(event) {
+      const modal = document.getElementById('hewanModal');
+      if (event.target === modal) modal.style.display = 'none';
+    };
+  </script>
+</body>
+</html>
